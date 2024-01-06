@@ -52,11 +52,7 @@ Follow these steps to get a copy of the project up and running on your local mac
 - Naive_Bayes(nb): 95.09
 - LogisticRegression(lr): 95.30
 - DecisionTreeClassifier(dt): 95.30
-- Suupport Vector Machine(SVM): 95.30
-
-Certainly! Below is an example of the "Future Work" section for your project. Adapt and customize it based on the specific aspects of your project and any potential directions you envision.
-
----
+- Support Vector Machine(SVM): 95.30
 
 ## Future Work
 
